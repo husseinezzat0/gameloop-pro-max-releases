@@ -1,4 +1,10 @@
 {
-    "note":  "Awaiting explicit approval to activate 1.0.10 on production /api/latest.",
-    "release":  null
+    "version":  "1.0.10",
+    "bytes":  109190436,
+    "mirrors":  [
+                    "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.10/GameLoop-Pro-Max-1.0.10.exe"
+                ],
+    "sha256":  "580d24d6d225d90b2b51bcb7b68153272913bb79331a0603fecda4c80da51444",
+    "publishedAt":  "2026-12-07T20:02:50.972Z",
+    "url":  "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.10/GameLoop-Pro-Max-1.0.10.exe"
 }
