@@ -1,10 +1,17 @@
 {
-    "version":  "1.0.10",
-    "bytes":  109190436,
+    "version":  "1.0.11",
+    "sha256":  "b65da0d48eb11d36464424fbf66a9745fa95cdcc49319b46b094b040f6a52f03",
+    "bytes":  109190228,
+    "publishedAt":  "2026-12-08T10:37:36.440Z",
+    "url":  "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.11/GameLoop-Pro-Max-1.0.11.exe",
     "mirrors":  [
-                    "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.10/GameLoop-Pro-Max-1.0.10.exe"
+                    "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.11/GameLoop-Pro-Max-1.0.11.exe"
                 ],
-    "sha256":  "580d24d6d225d90b2b51bcb7b68153272913bb79331a0603fecda4c80da51444",
-    "publishedAt":  "2026-12-07T20:02:50.972Z",
-    "url":  "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.10/GameLoop-Pro-Max-1.0.10.exe"
+    "previous":  {
+                     "version":  "1.0.10",
+                     "sha256":  "580d24d6d225d90b2b51bcb7b68153272913bb79331a0603fecda4c80da51444",
+                     "bytes":  109190436,
+                     "publishedAt":  "2026-12-07T20:02:50.972Z",
+                     "url":  "https://github.com/husseinezzat0/gameloop-pro-max-releases/releases/download/v1.0.10/GameLoop-Pro-Max-1.0.10.exe"
+                 }
 }
